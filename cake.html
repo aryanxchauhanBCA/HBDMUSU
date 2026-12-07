@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff7fb"><meta name="description" content="A little birthday world made especially for Musu.">
+<title>Make a Wish | A Little World Made for Musu</title>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/responsive.css">
+</head><body data-page="cake.html">
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html">A Little World for Musu ♡</a>
+<button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="nav-links"><a href="birthday.html" class="">Home</a><a href="memories.html" class="">Memories</a><a href="reasons.html" class="">Reasons</a><a href="letter.html" class="">My Letter</a><a href="journey.html" class="">Our Journey</a><a href="cake.html" class="active">Make a Wish</a><a href="wishes.html" class="">Special Wishes</a><a href="surprise.html" class="">Final Surprise</a></nav></div></header>
+<main><section class="page-hero container"><div class="eyebrow">A wish just for you</div><h1 class="section-title">Make a Wish, Musu! 🎂</h1><p class="lead">Take a little moment, make a wish, then press the button when you're ready.</p></section><section class="container section"><div class="glass cake-wrap"><div class="cake" aria-label="Birthday cake with one candle"><div class="cake-top"></div><div class="cake-base"></div><div class="candle"><span class="flame" id="flame"></span></div></div><button class="btn" id="wishButton">Make a Wish ✨</button><h2 id="cakeMessage" class="script" style="font-size:2rem;color:#a75f86;min-height:48px;margin-top:25px">Your wish is waiting...</h2><p class="muted">May this year bring you kind people, brave dreams and countless reasons to smile.</p></div></section></main>
+<footer class="footer"><div class="script">Made with love, just for Musu ♡</div><p>Every little detail is a wish for your happiness.</p><a href="birthday.html">← Back to birthday home</a></footer>
+<div class="music-dock"><button id="musicToggle" aria-label="Play or pause music">▶</button><span>Our melody</span><input id="musicVolume" aria-label="Music volume" type="range" min="0" max="1" step=".05" value=".35"></div>
+<audio id="backgroundMusic"
+       src="assets/birthday1.mp3"
+       loop
+       autoplay
+       preload="auto"></audio><div class="toast" id="toast" role="status"></div>
+<script src="js/main.js"></script><script src="js/music.js"></script><script src="js/animations.js"></script><script src="js/countdown.js"></script><script src="js/interactions.js"></script>
+</body></html>

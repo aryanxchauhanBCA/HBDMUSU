@@ -1,0 +1,13 @@
+document.addEventListener('DOMContentLoaded',()=>{
+ document.querySelectorAll('.reason-card,.wish-card').forEach(card=>{const flip=()=>card.classList.toggle(card.classList.contains('reason-card')?'revealed':'flipped');card.addEventListener('click',flip);card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}})});
+ const gallery=document.getElementById('memoryGallery'),lightbox=document.getElementById('lightbox');
+ if(gallery&&lightbox){gallery.addEventListener('click',e=>{const img=e.target.closest('img');if(img){lightbox.querySelector('img').src=img.src;lightbox.classList.add('open')}});lightbox.addEventListener('click',e=>{if(e.target===lightbox||e.target.tagName==='BUTTON')lightbox.classList.remove('open')})}
+ const openLetter=document.getElementById('openLetter'),paper=document.getElementById('letterPaper'),env=document.getElementById('envelope'),typed=document.getElementById('typedLetter');
+ if(openLetter){openLetter.addEventListener('click',()=>{env.classList.add('opened');paper.classList.add('show');openLetter.disabled=true;openLetter.textContent='Your letter is open ♡';const message='Happy Birthday, Musu! I hope today reminds you how special you are. Thank you for being your own wonderful self and for bringing so many lovely moments into the world. I hope the year ahead is full of new adventures, peaceful days, laughter and dreams coming true. Keep being you, Muskan — that is more than enough. ♡';let i=0;const timer=setInterval(()=>{typed.textContent=message.slice(0,++i);if(i>=message.length)clearInterval(timer)},28)})}
+ const wish=document.getElementById('wishButton'),flame=document.getElementById('flame'),cakeMsg=document.getElementById('cakeMessage');
+ if(wish)wish.addEventListener('click',()=>{flame?.classList.add('out');cakeMsg.textContent='Your wish has been sent into the universe, Musu! ✨';wish.disabled=true;wish.textContent='Wish made ♡';window.makeConfetti?.(90)});
+ const gift=document.getElementById('openGift'),giftBox=document.getElementById('giftBox'),giftMsg=document.getElementById('giftMessage');
+ if(gift)gift.addEventListener('click',()=>{giftBox.classList.add('open');giftBox.textContent='💝';giftMsg.classList.add('show');gift.disabled=true;gift.textContent='Gift opened ♡';window.makeConfetti?.(55)});
+ const final=document.getElementById('finalHug'),burst=document.getElementById('heartBurst');
+ if(final)final.addEventListener('click',()=>{burst.textContent='♡ ♥ ♡ ♥ ♡';burst.classList.add('pulse');window.makeConfetti?.(110);final.textContent='A whole sky full of happiness for you! ♡';final.disabled=true});
+});

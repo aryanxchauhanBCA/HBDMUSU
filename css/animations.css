@@ -1,0 +1,5 @@
+/* Optional decorative motion layer */
+.petal{position:fixed;top:-30px;z-index:1;pointer-events:none;color:#e9a9c4;animation:petalFall linear forwards}
+@keyframes petalFall{to{transform:translateY(110vh) rotate(540deg);opacity:.1}}
+.confetti-piece{position:fixed;top:-15px;z-index:90;width:9px;height:14px;pointer-events:none;animation:confettiDrop 2.6s ease-in forwards}
+@keyframes confettiDrop{to{transform:translate(var(--drift),105vh) rotate(760deg);opacity:0}}

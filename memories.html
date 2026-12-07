@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff7fb"><meta name="description" content="A little birthday world made especially for Musu.">
+<title>Our Memories | A Little World Made for Musu</title>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/responsive.css">
+</head><body data-page="memories.html">
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html">A Little World for Musu ♡</a>
+<button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="nav-links"><a href="birthday.html" class="">Home</a><a href="memories.html" class="active">Memories</a><a href="reasons.html" class="">Reasons</a><a href="letter.html" class="">My Letter</a><a href="journey.html" class="">Our Journey</a><a href="cake.html" class="">Make a Wish</a><a href="wishes.html" class="">Special Wishes</a><a href="surprise.html" class="">Final Surprise</a></nav></div></header>
+<main><section class="page-hero container"><div class="eyebrow">The scrapbook of us</div><h1 class="section-title">Our Memories 📷</h1><p class="lead">A little gallery for the moments you want to keep close.</p></section><section class="container section"><div class="photo-grid" id="memoryGallery">
+<figure class="photo-card" style="--tilt:-2deg" tabindex="0"><img src="img\p1.jpg" alt="A favourite memory"><figcaption>Memory 1 — "One beautiful day, two happy souls, and countless memories. 🌸"</figcaption></figure><figure class="photo-card" style="--tilt:1.5deg" tabindex="0"><img src="img\p2.jpg" alt="A favourite memory"><figcaption>Memory 2 — "Some moments become memories, and some memories become my favourite part of life. ❤️"</figcaption></figure><figure class="photo-card" style="--tilt:-1deg" tabindex="0"><img src="img\p3.jpg" alt="A favourite memory"><figcaption>Memory 3 — "Your smile makes even the simplest moments special. 🌼"</figcaption></figure><figure class="photo-card" style="--tilt:2deg" tabindex="0"><img src="img\p4.jpg" alt="A favourite memory"><figcaption>Memory 4 — "If eyes could tell stories, ours would never end. 👀❤️"</figcaption></figure><figure class="photo-card" style="--tilt:-1.5deg" tabindex="0"><img src="img\p5.jpg" alt="A favourite memory"><figcaption>Memory 5 — "A little handmade cuteness, just like the happiness you bring into my life. 🧸💛"</figcaption></figure><figure class="photo-card" style="--tilt:1deg" tabindex="0"><img src="img\p6.jpg" alt="A favourite memory"><figcaption>Memory 6 — "Not a perfect picture, just a perfect memory to keep forever. 🥹❤️"</figcaption></figure></div></section><div class="lightbox" id="lightbox"><button aria-label="Close image">×</button><img alt="Enlarged memory"></div></main>
+<footer class="footer"><div class="script">"Every picture has a story, every story has a memory, and every memory has a special place in my heart. Happy Birthday, Musu! ❤️"</div><a href="birthday.html">← Back to birthday home</a></footer>
+<div class="music-dock"><button id="musicToggle" aria-label="Play or pause music">▶</button><span>Our melody</span><input id="musicVolume" aria-label="Music volume" type="range" min="0" max="1" step=".05" value=".35"></div>
+<audio id="backgroundMusic"
+       src="assets/birthday.mp3"
+       loop
+       autoplay
+       preload="auto"></audio><div class="toast" id="toast" role="status"></div>
+<script src="js/main.js"></script><script src="js/music.js"></script><script src="js/animations.js"></script><script src="js/countdown.js"></script><script src="js/interactions.js"></script>
+</body></html>
